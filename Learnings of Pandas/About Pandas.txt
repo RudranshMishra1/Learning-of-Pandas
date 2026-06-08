@@ -1,0 +1,8 @@
+Use cases:
+    - Data (cleaning, alaysis, transformation, visualization-basic level, aggregation, filtering & selection)
+    - File handling
+    - Time series analysis
+
+Pandas series:
+    - Series are Vertical ( Stacking any data )
+    - Arrays are Horiznontal
